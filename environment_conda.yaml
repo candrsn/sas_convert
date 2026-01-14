@@ -1,0 +1,9 @@
+name: sas7bdat_convert
+
+dependencies:
+  - pandas
+  - pyarrow
+  - fastparquet
+  - bzip2
+  - requests
+  - pip
